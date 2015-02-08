@@ -1,15 +1,15 @@
-The purpose of this document is to provide step by step instruction to installing Tribes 2 and the Tribes 2 RPG mod.
-	• Download Tribes 2 from http://www.tribesnext.com/
-	• Install the patch from that site.
-	• Navigate to the Tribes2\GameData directory.
-	• Clone the git repo from https://github.com/Jusctsch5/ironsphererpg/commits/master.
-	• Extract the files seen in ExtractTheseToGameDataFolder to the parent directory.
+# The purpose of this document is to provide step by step instruction to installing Tribes 2 and the Tribes 2 RPG mod.
+* Download Tribes 2 from http://www.tribesnext.com/
+* Install the patch from that site.
+* Navigate to the Tribes2\GameData directory.
+* Clone the git repo from https://github.com/Jusctsch5/ironsphererpg/commits/master.
+Extract the files seen in ExtractTheseToGameDataFolder to the parent directory.
 
 Joining a Server:
-	• (Make sure that you have joined the Hamachi Network shared by the Server creator.)
-	• Run the Ironsphere Offline batch file (one of the extracted files).
-	• Click on the LAN Game tab at the bottom of the screen.
-	• A new warrior can be created from the left side of the screen. Only the name of the warrior matters for Ironsphere.
+(Make sure that you have joined the Hamachi Network shared by the Server creator.)
+Run the Ironsphere Offline batch file (one of the extracted files).
+Click on the LAN Game tab at the bottom of the screen.
+A new warrior can be created from the left side of the screen. Only the name of the warrior matters for Ironsphere.
 	• When the proper warrior has been selected, click on the JOIN tab in the upper left-hand corner. 
 	• Refresh the list (bottom button) and join the active server titled Ironsphere RPG (or a more obvious name if I decide to rename the default).
 	• Click JOIN (bottom button).
@@ -25,9 +25,8 @@ Gotchas:
 	
 
 Playing Online (Not sure if this is a requirement when going through Hamachi):
-
-	• Configure Ports such that T2RPG can communicate to the hosted server.
-	• Perhaps also open the related port on your router.
+Configure Ports such that T2RPG can communicate to the hosted server.
+Perhaps also open the related port on your router.
 
 
 
