@@ -1,4 +1,4 @@
-# The purpose of this document is to provide step by step instruction to installing Tribes 2 and the Tribes 2 RPG mod.
+###The purpose of this document is to provide step by step instruction to installing Tribes 2 and the Tribes 2 RPG mod.
 * Download Tribes 2 from http://www.tribesnext.com/
 * Install the patch from that site.
 * Navigate to the Tribes2\GameData directory.
