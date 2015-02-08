@@ -3,7 +3,7 @@
 * Install the patch from that site.
 * Navigate to the Tribes2\GameData directory.
 * Clone the git repo from https://github.com/Jusctsch5/ironsphererpg/commits/master.
-Extract the files seen in ExtractTheseToGameDataFolder to the parent directory.
+* Extract the files seen in ExtractTheseToGameDataFolder to the parent directory.
 
 ### Joining a Server:
 (Make sure that you have joined the Hamachi Network shared by the Server creator.)
