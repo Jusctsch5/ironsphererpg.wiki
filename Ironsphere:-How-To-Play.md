@@ -1,9 +1,9 @@
 _"I don't really understand how to play this game."_ - John Schumacher, 17:53, 2/7/2015
 
-### History:
+### History
 Tribes 2 was one of the first games that I was aware of that supported LAN play, had an easy method of performing modifications, and had an active community. This mod probably wasn't one of the more popular ones. I enjoyed randomly walking around, exploring new areas, and dying in the 1.0 version of the game. The mod that I managed to pull together is based on the 2.0 version, which I believe is more playable due to the addition of certain features that I'll go over below (QUICKBINDS).Those that enjoy a minimalist experience (i.e. more like ADOM versus Skyrim) will likely enjoy some parts of this game.
 
-### Commands:
+### Commands
 
 
 
@@ -12,14 +12,14 @@ Quickbinding allows the mapping of text output to numerical buttons. As Ironsphe
 Quickbinding is one of the new features with the 2.0 version of the game. As mentioned above, I assume that you are playing with the default configurations which uses 0-9 as the quickbind keys. There are 0-5 quickbind keys by default, that means you get 6 quickbinds. More can be added, if needed, by modifying optional configurations. 
 
 To make a quickbind, follow the recipe below:
-#quickbind $quickbindKey $text
+"#quickbind $quickbindKey $text"
 
 Here are some examples:
 Sets quickbind key 1 to cast fireball:
-#quickbind 1 #cast fireball
+"#quickbind 1 #cast fireball"
 
 Sets quickbind key 2 to shove people (this sounds awesome):
-#quickbind 2 #shove
+"#quickbind 2 #shove"
 
 For those wondering, "What are all these fancy commands you're referencing?", there is another wiki page for that.
 
