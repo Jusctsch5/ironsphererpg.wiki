@@ -1,6 +1,6 @@
  Command            Skill           SP                           
  #sleep             ======          0  
- #say               Speech          0                                
+ #say      ![](https://plus.google.com/u/0/photos/117699150740842830282/albums/6113331917823921569/6113331916942141234?authkey=CITjypjv3uWK-AE&pid=6113331916942141234&oid=117699150740842830282)         Speech          0                                
  #whisper           Speech          0                                
  #tell              Speech          0                                
  #zone              Speech          0                                
