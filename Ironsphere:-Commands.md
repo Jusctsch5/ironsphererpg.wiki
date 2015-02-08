@@ -2,7 +2,7 @@ or, How to train your dragon
 
 Command			Skill				SP
 
-#say 				Speech			0
+ #say 				Speech			0
 #whisper			Speech			0
 #tell				Speech			0
 #zone				Speech			0
