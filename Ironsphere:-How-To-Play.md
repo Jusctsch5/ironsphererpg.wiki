@@ -13,7 +13,8 @@ Tribes 2 was one of the first games that I was aware of that supported LAN play,
  * Speaking of beds, they act as respawn points, so search them out!
  * Most weapons and armor have skill requirements. These requirements are not documented, so attempt to equip a weapon after leveling up the related skill if you were previously unable to. 
  * The cave across the bridge is the first dungeon. 
- * The stronger you get, the less experience weaker enemies will give to you. Search out stronger opponents!
+ * The stronger you get, the less experience weaker enemies will give to you. Search out stronger opponents!  
+
 ### Controls
 (Note - this whole section assumes that you're running with the base set of controls. If you want to modify the controls, you are able to by hitting Escape, clicking OPTIONS, and navigating to CONTROLS. Actually, that's a better reference than this document will ever be. Anyway...)  
 Movement is handled with the wasd keys.   
