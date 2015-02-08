@@ -6,12 +6,12 @@ Tribes 2 was one of the first games that I was aware of that supported LAN play,
 ### General Tips
 (In this section, I will regurgitate helpful tips that I've discovered in playing the game.)  
 
-### Commands
+### Controls
 (Note - this whole section assumes that you're running with the base set of controls. If you want to modify the controls, you are able to by hitting Escape, clicking OPTIONS, and navigating to CONTROLS. Actually, that's a better reference than this document will ever be. Anyway...)  
 Movement is handled with the wasd keys.   
 'C' opens up the Ironsphere Menu GUI made exclusively for the mod. It allows the viewing of stats, allocation of skills, modification of what LCK does, and miscellaneous party options.  
 'I' opens up the Inventory, where items can be equipped and used.  
-'The Mouse Wheel' can be used to quickly switch weapons.
+'The Mouse Wheel' can be used to quickly switch weapons.  
 '#' opens up the in-game command window, which is used for spells, skills, and NPC dialog.  
 'Control+K' commits suicide. (If you ever heard Adam Nelson or Joe Burneik reference control-K, this is where it's from).  
 
