@@ -5,7 +5,15 @@ Tribes 2 was one of the first games that I was aware of that supported LAN play,
 
 ### General Tips
 (In this section, I will regurgitate helpful tips that I've discovered in playing the game.)  
-
+ * Every class is at least reasonable with one type of weapon, so hone at least one melee skill.
+ * Ranged and Magic attacks should not be depended on at lower levels.
+ * Your bank starts out with 2500 gold.
+ * When you die, your equipped items are dropped at your place of death.
+ * You can sleep on beds to recover your health and mana with #sleep.
+ * Speaking of beds, they act as respawn points, so search them out!
+ * Most weapons and armor have skill requirements. These requirements are not documented, so attempt to equip a weapon after leveling up the related skill if you were previously unable to. 
+ * The cave across the bridge is the first dungeon. 
+ * The stronger you get, the less experience weaker enemies will give to you. Search out stronger opponents!
 ### Controls
 (Note - this whole section assumes that you're running with the base set of controls. If you want to modify the controls, you are able to by hitting Escape, clicking OPTIONS, and navigating to CONTROLS. Actually, that's a better reference than this document will ever be. Anyway...)  
 Movement is handled with the wasd keys.   
