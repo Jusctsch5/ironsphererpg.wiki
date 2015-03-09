@@ -1,5 +1,6 @@
 ###The purpose of this document is to provide step-by-step instructions for installing Tribes 2 and the Ironsphere RPG mod. Please first install Hamachi, as it is required for this solution.
 * Download Tribes 2 from http://www.tribesnext.com/ (Note - this solution does not require the patch)
+* Install Tribes 2
 * Navigate to the Tribes2\GameData directory.
 * Clone the git repo from https://github.com/Jusctsch5/ironsphererpg/commits/master.
 * Extract the files seen in ExtractTheseToGameDataFolder to the parent directory.
