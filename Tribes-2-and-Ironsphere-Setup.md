@@ -17,6 +17,7 @@
 * Click JOIN (bottom button).
 
 ###To Create a Server:
+Out of data
 * Simply run the Ironsphere Server batch file (Not Offline).
 * Follow the above steps for creating a server.
 * For each member of the Hamachi group, set their VPN alias to share the subnet of the ip address given to you by Hamachi. This gets around a patch that was added to Tribes 2.
