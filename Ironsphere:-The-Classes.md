@@ -6,7 +6,7 @@ There are four main classes in Ironsphere. They are as follows: Priest, Rogue, W
 (B) Secondary skills use a 1.1 <-> 1.5 multiplier  
 (C) Mediocre skills use a 0.6 <-> 1.0 multiplier  
 (D) Weak skills use a 0.3 <-> 0.5 multiplier  
-(F) Very weak skills use a 0.2 multiplier 
+(F) Very weak skills use a 0.2 multiplier  
 (U) Unsuitable skills for a specific class use a 0.1 multiplier
 
 |                   | Cleric | Druid | Thief | Bard | Fighter | Paladin | Ranger | Mage | Conjurer |
