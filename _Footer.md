@@ -1,1 +1,0 @@
-+ #cast flow          50 neutral magic
