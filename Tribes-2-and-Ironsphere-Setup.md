@@ -4,6 +4,9 @@
 * Download the Tribes Next Patch and execute it.
 * Navigate to the Tribes2\GameData directory.
 * Clone the git repo from https://github.com/Jusctsch5/ironsphererpg/commits/master.
+OR
+* Download the zip file https://github.com/Jusctsch5/ironsphererpg/archive/master.zip
+THEN
 * Extract the files seen in ExtractTheseToGameDataFolder to the parent directory.
 
 ### Joining a Server:
@@ -17,7 +20,6 @@
 * Click JOIN (bottom button).
 
 ###To Create a Server:
-Out of data
 * Simply run the Ironsphere Server batch file (Not Offline).
 * Follow the above steps for creating a server.
 * For each member of the Hamachi group, set their VPN alias to share the subnet of the ip address given to you by Hamachi. This gets around a patch that was added to Tribes 2.
