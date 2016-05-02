@@ -6,7 +6,6 @@
 * Clone the git repo from https://github.com/Jusctsch5/ironsphererpg/commits/master.
 OR
 * Download the zip file https://github.com/Jusctsch5/ironsphererpg/archive/master.zip
-THEN
 * Extract the files seen in ExtractTheseToGameDataFolder to the parent directory.
 
 ### Joining a Server:
