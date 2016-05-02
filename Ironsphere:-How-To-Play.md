@@ -1,4 +1,4 @@
-_"I don't really understand how to play this game."_ - John Schumacher, 17:53, 2/7/2015
+_"I don't really understand how to play this game."_ - Me, 17:53, 2/7/2015
 
 ### History
 Tribes 2 was one of the first games that I was aware of that supported LAN play, had an easy method of performing modifications, and had an active community. This mod probably wasn't one of the more popular ones. I enjoyed randomly walking around, exploring new areas, and dying in the 1.0 version of the game. The mod that I managed to pull together is based on the 2.0 version, which I believe is more playable due to the addition of certain features that I'll go over below (QUICKBINDS).Those that enjoy a minimalist experience (i.e. more like ADOM versus Skyrim) will likely enjoy some parts of this game.
@@ -22,7 +22,7 @@ Movement is handled with the wasd keys.
 'I' opens up the Inventory, where items can be equipped and used.  
 'The Mouse Wheel' can be used to quickly switch weapons.  
 '#' opens up the in-game command window, which is used for spells, skills, and NPC dialog.  
-'Control+K' commits suicide. (If you ever heard Adam Nelson or Joe Burneik reference control-K, this is where it's from).  
+'Control+K' commits suicide. (If you heard someone reference control-K, this is where it's from).  
 
 ### Quickbinding
 Quickbinding allows the mapping of text output to numerical buttons. As Ironsphere uses text output to control casting spells, activating skills, and communicating with NPCs, this is extremely valuable and should be understood if one wants to actually play the game.
