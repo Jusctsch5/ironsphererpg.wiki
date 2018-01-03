@@ -18,18 +18,18 @@ OR
 * Refresh the list (bottom button) and join the active server titled Ironsphere RPG (or a more obvious name if I decide to rename the default).
 * Click JOIN (bottom button).
 
-###To Create a Server:
+### To Create a Server:
 * Simply run the Ironsphere Server batch file (Not Offline).
 * Follow the above steps for creating a server.
 * For each member of the Hamachi group, set their VPN alias to share the subnet of the ip address given to you by Hamachi. This gets around a patch that was added to Tribes 2.
 
-###Gotchas:
+### Gotchas:
 * Make sure to run the mentioned batch files or else you may be greeted with this message:
 "This is a TribesNext server. You must install the TribesNExt client to play. ..."
 * This message also seems to imply that the TribesNext patch failed to apply across all files. I haven't had this issue, but now you're warned.
 	
 
-###Playing Online (Not sure if this is a requirement when going through Hamachi):
+### Playing Online (Not sure if this is a requirement when going through Hamachi):
 * Configure Ports such that T2RPG can communicate to the hosted server.
 * Perhaps also open the related port on your router.
 * http://www.tribesnext.com/forum/index.php?topic=2746.0
